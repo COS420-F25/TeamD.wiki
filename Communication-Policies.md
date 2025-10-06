@@ -14,7 +14,7 @@
 
 @all -> you need all team members attention AND Dr. Greg's.
 
-Response expectations:
+# Response expectations:
 
 Please check-in at 10 AM and 9 PM
      
