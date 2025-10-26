@@ -8,10 +8,10 @@ Task Author: Completes initial work, summarizes changes, and contacts assigned r
 
 Reviewer: Checks the task against rubric requirements, examples, and assigned comments. Either marks it done or contact task author for changes/fixes.
 
-PM: Verifies that all tasks have completed quality checks 48 hours before the deliverable deadline.
+Project Manager (PM): Verifies that all tasks have completed quality checks 48 hours before the deliverable deadline.
 
 Process Overview
-Each task in the Kanban has a “Ready for QC” due date, set 72 hours before submission.
+Each task in the Kanban has a “Quality Check” due date, set 72 hours before submission.
 
 Author tags reviewer via comment. Example in comment: “@Anon please review”.
 
@@ -23,7 +23,7 @@ Format and clarity
 
 Integration with other deliverables
 
-Reviewer adds a brief optional QC status comment summarizing feedback and moves the task to “Ready for Review” or “Done.”
+Reviewer adds a brief optional QC status comment summarizing feedback and moves the task to “Done.”
 
 If revision needed, task cycles back to In Progress until approved.
 
@@ -40,11 +40,12 @@ Summary of findings and fix confirmation
 
 Time Schedule Example
 Phase	                     Time Frame	                    Description
-Task Creation	             Week start	                            Task created with description and rubric section reference
-Work Completion	             T–72 hours	                            Developer/author moves task to “Waiting for QC”
+Task Creation	             Week start	                    Task created with description and rubric section reference
+Work Completion	             T–72 hours	                    Developer/author moves task to “Waiting for QC”
 Peer Quality Check	     T–48 hours	                    Assigned review completed, feedback left
 Final Integration	     T–24 hours	                    Team runs deliverable review meeting, all QC complete
 Tools Used
+
 Kanban (GitHub Projects): 
 Tracks statuses: Product Backlog, To Do/Sprint Backlog, In Progress, 10%-90% done, Quality Checking, and Done.
 
@@ -57,6 +58,6 @@ The sprint lead ensures:
 
 Every task shows reviewer activity.
 
-Each document linked to Deliverable 1 has at least one reviewer comment resolved.
+Each document linked to each Deliverable for that time has at least one reviewer comment resolved.
 
 Tasks missing QC after T–72 hours are flagged at the sprint review.
